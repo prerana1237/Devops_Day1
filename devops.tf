@@ -133,7 +133,7 @@ resource "aws_instance" "myec2" {
 
               cd /var/www/html
               sudo rm -rf *
-              sudo git clone https://github.com/pranu812005/Eduspark.git .
+              sudo git clone https://github.com/prerana1237/index1.git .
               EOF
   tags = {
     Name = "Devops_instance"
@@ -143,4 +143,5 @@ resource "aws_instance" "myec2" {
 # ---------------- Output ----------------
 output "public_ip" {
   value = aws_instance.myec2.public_ip
+
 }
